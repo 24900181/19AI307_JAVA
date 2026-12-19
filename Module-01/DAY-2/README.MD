@@ -55,16 +55,7 @@ public class Demo{
 
 ## OUTPUT:
 
-```
-Input    Expected   Got
-
-20       true       true
-34
-
-124      false      false
-23
-
-```
+<img width="400" height="262" alt="image" src="https://github.com/user-attachments/assets/45b1156b-8a04-49d3-8192-afc145e27093" />
 
 
 ## RESULT:
