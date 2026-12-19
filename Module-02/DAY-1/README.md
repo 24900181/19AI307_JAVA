@@ -29,13 +29,32 @@ RegisterNumber:
 ## Sourcecode.java:
 
 
+```java
+import java.util.Scanner;
 
+public class CubeCalculator {
+
+    public static int calculateCube(int number) {
+        return number * number * number;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int number = scanner.nextInt();
+        int cube = calculateCube(number);
+        System.out.println("Cube is: "+ cube);
+    }
+}
+
+
+```
 
 
 
 
 ## OUTPUT:
 
+<img width="830" height="297" alt="image" src="https://github.com/user-attachments/assets/67bb0015-2f9a-43d9-97d1-2cec006f0791" />
 
 
 ## RESULT:
