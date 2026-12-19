@@ -22,14 +22,30 @@ III.	Call the displayDetails() method for each student.
  ```
 /*
 Program to implement a Static Variable using Java
-Developed by: 
-RegisterNumber:  
+Developed by: NETHRA K
+RegisterNumber:  212224230184
 */
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.Scanner;
+public class Main{
+public static void main (String[] args){
+int num=7;
+find_Oddeven(num);
+}
 
+static void find_Oddeven(int num){
+  if(num%2==0) 
+      System.out.println(num+" is even"); 
+  else 
+      System.out.println(num+" is odd");
+ }
+}
+
+```
 
 
 
@@ -37,6 +53,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="493" height="243" alt="image" src="https://github.com/user-attachments/assets/cb44f4c1-b55c-4a3c-86e4-a04e0cecedcd" />
 
 
 ## RESULT:
