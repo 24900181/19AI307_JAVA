@@ -20,21 +20,56 @@ To create a Java program using constructor to print the circumference of rectang
  ```
 /*
 Program to implement a Constructor using Java
-Developed by: 
-RegisterNumber:  
+Developed by: NETHRA K
+RegisterNumber: 212224230184 
 */
 ```
 
 ## Sourcecode.java:
 
+```java
 
+class Rectangle 
+ { 
+    int length;
+    int width;
+    Rectangle (int l, int w) 
+    {  
+        //Write your code here
+        length=l;
+        width=w;
+    } 
+    Rectangle (Rectangle obj) 
+    { 
+        //Write your code here
+        this.length=obj.length;
+        this.width=obj.width;
+        
+    } 
+    int circumference () 
+    { 
+        //Write your code here
+        return (length+width)*2+8;
+    } 
+} 
+    //class to create Rectangle object and calculate area 
+public class CopyConstructor 
+{ 
+    public static void main(String[] args) 
+    { 
+        Rectangle  firstRect = new Rectangle (5,6); 
+        //Write your code here
+        System.out.println("Area  of First Rectangle : "+firstRect.circumference());
+        Rectangle secondRect = new Rectangle (firstRect);
+        System.out.println("Area of First Second Rectangle : "+secondRect.circumference());
+    } 
+} 
 
-
-
-
+```
 
 ## OUTPUT:
 
+<img width="992" height="235" alt="image" src="https://github.com/user-attachments/assets/33ffcb72-540d-4966-a44b-ec958bd803ab" />
 
 
 ## RESULT:
