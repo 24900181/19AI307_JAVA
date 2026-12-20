@@ -23,20 +23,43 @@ To Create a java program use replace() method replaces the given String from the
  ```
 /*
 Program to implement a String Builder using Java
-Developed by: 
-RegisterNumber:  
+Developed by: NETHRA K
+RegisterNumber:  212224230184
 */
 ```
 
 ## Sourcecode.java:
 
+```java
 
+import java.util.Scanner;
 
+public class StringLength {
+    public static void main(String[] args) {
+        // Create a Scanner object to read input
+        Scanner scanner = new Scanner(System.in);
 
+        String input = scanner.nextLine();
 
+        // Create a StringBuilder object with the input string
+        StringBuilder sb = new StringBuilder(input);
 
+        // Get the length of the string
+        int length = sb.length();
+
+        // Output the result
+        System.out.println("The size of the String is " + length);
+
+        // Close the scanner
+        scanner.close();
+    }
+}
+
+```
 
 ## OUTPUT:
+
+<img width="932" height="265" alt="image" src="https://github.com/user-attachments/assets/2e508b25-20cf-4b78-8c03-ef9e3d8dea0f" />
 
 
 
