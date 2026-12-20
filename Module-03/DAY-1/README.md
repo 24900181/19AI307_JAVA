@@ -18,20 +18,36 @@ To create a java program to read input and print length of the string in java.
  ```
 /*
 Program to implement a String and its Operations using Java
-Developed by: 
-RegisterNumber:  
+Developed by: NETHRA K
+RegisterNumber:  212224230184
 */
 ```
 
 ## Sourcecode.java:
 
+```java
 
+import java.util.Scanner;
+public class Main {
+	public static void main(String[] args)
+	{
+    	// Here str is a string object
+   	Scanner sc = new Scanner(System.in);  // Create a Scanner object
+   	String str = sc.nextLine();
 
+ 
+    	System.out.println(
+        	"The size of "
+        	+ "the String is "
+        	+ str.length());
+	}
+}
 
-
+```
 
 
 ## OUTPUT:
+<img width="1143" height="408" alt="image" src="https://github.com/user-attachments/assets/29ba909f-85eb-49b6-8e3a-0b457647605d" />
 
 
 
