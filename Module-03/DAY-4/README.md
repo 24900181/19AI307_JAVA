@@ -21,20 +21,30 @@ To create a java program using StringTokenizer class that tokenizes a string "My
  ```
 /*
 Program to implement a String Tokenizer using Java
-Developed by: 
-RegisterNumber:  
+Developed by: NETHRA K
+RegisterNumber:  212224230184
 */
 ```
 
 ## Sourcecode.java:
 
+```java
 
-
-
-
+import java.util.StringTokenizer;  
+public class Simple{  
+ public static void main(String args[]){  
+   StringTokenizer st = new StringTokenizer("My name is Java Programming"," ");  
+     while (st.hasMoreTokens()) {  
+         System.out.println(st.nextToken());  
+     }  
+   }  
+}  
+```
 
 
 ## OUTPUT:
+
+<img width="615" height="332" alt="image" src="https://github.com/user-attachments/assets/eded8da1-6396-4649-80c5-dc37b6d3948f" />
 
 
 
