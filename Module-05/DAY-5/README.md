@@ -21,21 +21,65 @@ b.	Create an object of ArrayOperation and call findMax() by passing the ArrayDat
  ```
 /*
 Program to implement a HAS-A RelationShip
-Developed by: 
-RegisterNumber:  
+Developed by:  NETHRA K
+RegisterNumber:  212224230184
 */
 ```
 
 ## Sourcecode.java:
 
+```java
+import java.util.Scanner;
+class fun{
+    public int largest(int[] array) {
+    
+    
+    int max = array[0];
+
+   
+    for (int i = 1; i < array.length; i++) {
+      if (max < array[i])
+        max = array[i];
+    }
+
+    return max;
+  }
+}
+public class ArrayProgram {
+
+  public static void main(String[] args) {
+   
+    Scanner scan = new Scanner(System.in);
+
+    
+    int size = 0;
+    int arr[] = null;
+
+   
+    size = scan.nextInt();
+
+   
+    arr = new int[size];
+
+  
+  
+    for (int i = 0; i < arr.length; i++) {
+      arr[i] = scan.nextInt();
+    }
+    fun obj=new fun();
+   
+    System.out.println("Largest element = " + obj.largest(arr));
+
+  }
+}
 
 
-
-
-
+```
 
 ## OUTPUT:
 
+
+<img width="737" height="537" alt="image" src="https://github.com/user-attachments/assets/9b01d023-00e8-4b6e-8c6f-698d611a57b3" />
 
 
 ## RESULT:
