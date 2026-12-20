@@ -19,20 +19,47 @@ To write a Java program that reads an array size and elements from the user and 
 /*
 Program to implement a Smallest Element in an Array
 Developed by: 
-RegisterNumber:  
+RegisterNumber:  212224230184
 */
 ```
 
 ## Sourcecode.java:
 
+```java
+import java.util.Scanner;
+
+public class LargestElement {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int size = scanner.nextInt();
+        int[] array = new int[size];
+
+        for (int i = 0; i < size; i++) {
+            array[i] = scanner.nextInt();
+        }
+
+        int largest = array[0]; // Assume the first element is the largest initially
+
+        for (int i = 1; i < size; i++) {
+            if (array[i] > largest) {
+                largest = array[i];
+            }
+        }
+
+        System.out.println("The largest element in the array is: " + largest);
+
+        scanner.close();
+    }
+}
 
 
 
-
-
+```
 
 ## OUTPUT:
 
+<img width="998" height="360" alt="image" src="https://github.com/user-attachments/assets/211107b9-ac31-474c-9ae4-0bee167d1c2c" />
 
 
 ## RESULT:
